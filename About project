@@ -1,0 +1,37 @@
+About project 
+Developement Workflow 
+Code
+ ↓
+Git / GitHub
+ ↓
+Azure DevOps Pipeline
+ ↓
+Restore & Build
+ ↓
+Artifact Publishing
+ ↓
+Test Stage Configuration
+ ↓
+Azure Web App Deployment
+
+📂 Solution Structure
+project_Repo/
+│
+├── Capstone.API/
+│   ├── Controllers/
+│   ├── Program.cs
+│   └── ...
+│
+├── Capstone.DAL/
+│   ├── Models/
+│   ├── Repository/
+│   ├── DbContext/
+│   └── Migrations/
+│
+├── Capstone.React/
+│   ├── src/
+│   ├── components/
+│   ├── pages/
+│   └── ...
+│
+└── -pipelines.yml
